@@ -1,0 +1,47 @@
+=======================================================
+PREGUNTA 1 — Probabilidad de completar con Q 3,000
+=======================================================
+Sobres posibles con Q 3000: 315
+
+Sobres promedio para completar: 1063.0  IC95%=[1037.8, 1088.1]
+Costo promedio estimado:        Q 10098.02
+P(completar con Q 3,000):       0.00%
+  Percentil 50%: 1038 sobres  (Q 9856)
+  Percentil 75%: 1162 sobres  (Q 11044)
+  Percentil 90%: 1259 sobres  (Q 11959)
+  Percentil 95%: 1377 sobres  (Q 13082)
+  Percentil 99%: 1627 sobres  (Q 15461)
+
+=======================================================
+PREGUNTA 2 — Estampas repetidas al completar el álbum
+=======================================================
+Repetidas promedio:          6220   IC95%=[6074, 6367]
+% repetidas / total:         86.1%  IC95%=[85.9%, 86.4%]
+Costo 'perdido' en duplic.:  Q 8442
+
+=======================================================
+PREGUNTA 3 — Sobres sueltos vs. cajas completas
+=======================================================
+Costo promedio (sueltos): Q 10023  IC95%=[Q9778, Q10267]
+Costo promedio (cajas):   Q 10340  IC95%=[Q10094, Q10586]
+Ahorro promedio (cajas):  Q -317  IC95%=[Q-357, Q-278]
+
+=======================================================
+PREGUNTA 4 — Intercambio entre dos coleccionistas
+=======================================================
+Sobres promedio (solo):  1045.9  IC95%=[1021.5, 1070.3]
+Sobres promedio (dúo):   698.5   IC95%=[685.2, 711.9]
+Ahorro promedio (dúo):   Q 3300 por persona
+
+=======================================================
+PREGUNTA 5 — P(no obtener una estampa específica)
+=======================================================
+  Sobres |  Analítico |  Simulación | IC95% lower | IC95% upper
+------------------------------------------------------------
+      50 |   69.9545% |    67.5000% |    61.0087% |    73.9913%
+     100 |   48.9363% |    54.5000% |    47.5985% |    61.4015%
+     200 |   23.9476% |    22.0000% |    16.2588% |    27.7412%
+     315 |   10.5278% |    10.0000% |     5.8422% |    14.1578%
+     500 |    2.8064% |     4.0000% |     1.2841% |     6.7159%
+     750 |    0.4701% |     0.0000% |     0.0000% |     0.0000%
+    1000 |    0.0788% |     0.0000% |     0.0000% |     0.0000%
